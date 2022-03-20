@@ -3,6 +3,7 @@
 memory game, 2 notes play, replay, 2 + 1 notes play, replay, etc. 
 ## References
  * The Feeble Files (game)
+ * [Piano Memory Game](https://play.google.com/store/apps/details?id=com.scry3d.piano)
 
 # (Hidden) observation
 ## Description
@@ -19,21 +20,21 @@ memory game, 2 notes play, replay, 2 + 1 notes play, replay, etc.
  * collect coins on road
  * do not get hit by other figure
 ## References
- * Pacman
+ * [Pacman (Wikipedia)](https://en.wikipedia.org/wiki/Pac-Man)
 
 # Bomberman
 ## Description
  * place bombs on road
  * try to surround other figure with bombs, so it cannot escape
 ## References
- * Bomberman
+ * [Bomberman (Wikipedia)](https://en.wikipedia.org/wiki/Bomberman)
 
 # Grand Theft Carriage (dt: Kutsche)
 ## Description
  * missions like in Grand Theft Auto
  * steal carriages and drive around
 ## References
- * Grand Theft Auto 1 & 2 (there we also have a flat map)
+ * [Grand Theft Auto 1](https://en.wikipedia.org/wiki/Grand_Theft_Auto_(video_game)) & 2 (there we also have a flat map)
 
 # Hurry up
 ## Description
@@ -48,18 +49,18 @@ memory game, 2 notes play, replay, 2 + 1 notes play, replay, etc.
 ## References
  * TODO
 
-# Labyrinth
+# Maze
 ## Description
- * there are road blocks placed at the map, so you have dead ends like in labyrinth
- * find the exit from the labyrinth
+ * there are road blocks placed at the map, so you have dead ends like in maze
+ * find the exit from the maze
 ## References
- * TODO
+ * [Maze (Wikipedia)](https://en.wikipedia.org/wiki/Maze)
 
 # Cariage chase (Kutschenrennen)
 ## Description
  * get to the finish before the other carriage
 ## References
- * TODO
+ * [Racing games](https://en.wikipedia.org/wiki/Racing_game)
 
 # Find the correct spot at the map
 ## Description
@@ -79,23 +80,25 @@ memory game, 2 notes play, replay, 2 + 1 notes play, replay, etc.
 ## References
  * TODO
 
-# Beat saber
+# Hit the notes
 ## Description
  * hit most of the incoming notes to win the game
 ## References
  * Beat saber
  * Guitar hero
  * ...
+ * [Frets on fire (Wikipedia)](https://en.wikipedia.org/wiki/Frets_on_Fire)
+ * [Rhythm game (Wikipedia)](https://en.wikipedia.org/wiki/Rhythm_game)
 
 # Speed
 ## Description
  * you cannot control the speed of your game figure / carriage and rush through the streets
  * despite the speed you should not hit anything, so you need to be very quick in your reactions
 ## References
- * Speed (film)
+ * [Speed (film)](https://en.wikipedia.org/wiki/Speed_(1994_film))
 
 # Rebuild city / Puzzle
 ## Description
  * you've got the buildings as separate pieces and need to place them at correct places in the city
 ## References
- * SimCity?
+ * [SimCity](https://en.wikipedia.org/wiki/SimCity)?
